@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">نماز</string>
+    <string name="inshallah">Inshallah</string>
+    <string name="rakaat_format">%d Rakaat</string>
+    <string name="fajr">Fajr</string>
+    <string name="dhuhr">Dhuhr</string>
+    <string name="asr">Asr</string>
+    <string name="maghrib">Maghrib</string>
+    <string name="isha">Isha</string>
+    <string name="location_permission_needed">Location permission needed to fetch accurate prayer times.</string>
+    <string name="exact_alarm_permission_needed">Exact alarm permission needed for notifications on time.</string>
+    <string name="grant">Grant</string>
+    <string name="error_fetching">Couldn\'t fetch new data. Showing latest available.</string>
+    <string name="fetching">Fetching prayer times...</string>
+    <string name="previous">Previous</string>
+    <string name="next">Next</string>
+</resources>

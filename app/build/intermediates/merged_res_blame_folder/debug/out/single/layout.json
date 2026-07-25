@@ -1,0 +1,18 @@
+[
+    {
+        "merged": "C:\\Users\\serajkhan_bamboobox\\.gradle\\daemon\\8.5\\com.namaaz.app-mergeDebugResources-40:\\layout\\item_prayer.xml",
+        "source": "C:\\Users\\serajkhan_bamboobox\\.gradle\\daemon\\8.5\\com.namaaz.app-main-43:\\layout\\item_prayer.xml"
+    },
+    {
+        "merged": "com.namaaz.app-mergeDebugResources-40:/layout/item_ayah.xml",
+        "source": "com.namaaz.app-main-43:/layout/item_ayah.xml"
+    },
+    {
+        "merged": "C:\\Users\\serajkhan_bamboobox\\.gradle\\daemon\\8.5\\com.namaaz.app-mergeDebugResources-40:\\layout\\activity_main.xml",
+        "source": "C:\\Users\\serajkhan_bamboobox\\.gradle\\daemon\\8.5\\com.namaaz.app-main-43:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\serajkhan_bamboobox\\.gradle\\daemon\\8.5\\com.namaaz.app-mergeDebugResources-40:\\layout\\item_ayah.xml",
+        "source": "C:\\Users\\serajkhan_bamboobox\\.gradle\\daemon\\8.5\\com.namaaz.app-main-43:\\layout\\item_ayah.xml"
+    }
+]

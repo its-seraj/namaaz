@@ -1,0 +1,4 @@
+com.namaaz.app.test.app-androidTest-0 C:\Users\serajkhan_bamboobox\Downloads\prayer\app\build\generated\res\resValues\androidTest\debug
+com.namaaz.app.test.app-mergeDebugAndroidTestResources-1 C:\Users\serajkhan_bamboobox\Downloads\prayer\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\merged.dir
+com.namaaz.app.test.app-mergeDebugAndroidTestResources-2 C:\Users\serajkhan_bamboobox\Downloads\prayer\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\stripped.dir
+com.namaaz.app.test.app-merged_res-3 C:\Users\serajkhan_bamboobox\Downloads\prayer\app\build\intermediates\merged_res\debugAndroidTest

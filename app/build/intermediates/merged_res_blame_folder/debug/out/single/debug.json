@@ -1,0 +1,62 @@
+[
+    {
+        "merged": "C:\\Users\\serajkhan_bamboobox\\.gradle\\daemon\\8.5\\com.namaaz.app-merged_res-41:\\xml_backup_rules.xml.flat",
+        "source": "C:\\Users\\serajkhan_bamboobox\\.gradle\\daemon\\8.5\\com.namaaz.app-main-43:\\xml\\backup_rules.xml"
+    },
+    {
+        "merged": "C:\\Users\\serajkhan_bamboobox\\.gradle\\daemon\\8.5\\com.namaaz.app-merged_res-41:\\mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "C:\\Users\\serajkhan_bamboobox\\.gradle\\daemon\\8.5\\com.namaaz.app-main-43:\\mipmap-anydpi-v26\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\serajkhan_bamboobox\\.gradle\\daemon\\8.5\\com.namaaz.app-merged_res-41:\\layout_item_ayah.xml.flat",
+        "source": "C:\\Users\\serajkhan_bamboobox\\.gradle\\daemon\\8.5\\com.namaaz.app-main-43:\\layout\\item_ayah.xml"
+    },
+    {
+        "merged": "com.namaaz.app-merged_res-41:/drawable-xxhdpi_ic_launcher_foreground.png.flat",
+        "source": "com.namaaz.app-main-43:/drawable-xxhdpi/ic_launcher_foreground.png"
+    },
+    {
+        "merged": "C:\\Users\\serajkhan_bamboobox\\.gradle\\daemon\\8.5\\com.namaaz.app-merged_res-41:\\drawable_ic_launcher_background.xml.flat",
+        "source": "C:\\Users\\serajkhan_bamboobox\\.gradle\\daemon\\8.5\\com.namaaz.app-main-43:\\drawable\\ic_launcher_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\serajkhan_bamboobox\\.gradle\\daemon\\8.5\\com.namaaz.app-merged_res-41:\\mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\serajkhan_bamboobox\\.gradle\\daemon\\8.5\\com.namaaz.app-main-43:\\mipmap-anydpi-v26\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\serajkhan_bamboobox\\.gradle\\daemon\\8.5\\com.namaaz.app-merged_res-41:\\xml_data_extraction_rules.xml.flat",
+        "source": "C:\\Users\\serajkhan_bamboobox\\.gradle\\daemon\\8.5\\com.namaaz.app-main-43:\\xml\\data_extraction_rules.xml"
+    },
+    {
+        "merged": "C:\\Users\\serajkhan_bamboobox\\.gradle\\daemon\\8.5\\com.namaaz.app-merged_res-41:\\drawable_ic_arrow_left.xml.flat",
+        "source": "C:\\Users\\serajkhan_bamboobox\\.gradle\\daemon\\8.5\\com.namaaz.app-main-43:\\drawable\\ic_arrow_left.xml"
+    },
+    {
+        "merged": "C:\\Users\\serajkhan_bamboobox\\.gradle\\daemon\\8.5\\com.namaaz.app-merged_res-41:\\drawable_ic_launcher_foreground.xml.flat",
+        "source": "C:\\Users\\serajkhan_bamboobox\\.gradle\\daemon\\8.5\\com.namaaz.app-main-43:\\drawable\\ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "C:\\Users\\serajkhan_bamboobox\\.gradle\\daemon\\8.5\\com.namaaz.app-merged_res-41:\\mipmap_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\serajkhan_bamboobox\\.gradle\\daemon\\8.5\\com.namaaz.app-main-43:\\mipmap\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\serajkhan_bamboobox\\.gradle\\daemon\\8.5\\com.namaaz.app-merged_res-41:\\mipmap_ic_launcher.xml.flat",
+        "source": "C:\\Users\\serajkhan_bamboobox\\.gradle\\daemon\\8.5\\com.namaaz.app-main-43:\\mipmap\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\serajkhan_bamboobox\\.gradle\\daemon\\8.5\\com.namaaz.app-merged_res-41:\\drawable_ic_arrow_right.xml.flat",
+        "source": "C:\\Users\\serajkhan_bamboobox\\.gradle\\daemon\\8.5\\com.namaaz.app-main-43:\\drawable\\ic_arrow_right.xml"
+    },
+    {
+        "merged": "com.namaaz.app-merged_res-41:/drawable_ic_launcher_background.xml.flat",
+        "source": "com.namaaz.app-main-43:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\serajkhan_bamboobox\\.gradle\\daemon\\8.5\\com.namaaz.app-merged_res-41:\\layout_item_prayer.xml.flat",
+        "source": "C:\\Users\\serajkhan_bamboobox\\.gradle\\daemon\\8.5\\com.namaaz.app-main-43:\\layout\\item_prayer.xml"
+    },
+    {
+        "merged": "C:\\Users\\serajkhan_bamboobox\\.gradle\\daemon\\8.5\\com.namaaz.app-merged_res-41:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\serajkhan_bamboobox\\.gradle\\daemon\\8.5\\com.namaaz.app-main-43:\\layout\\activity_main.xml"
+    }
+]

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="accent">#4DB6AC</color>
+    <color name="background">#121212</color>
+    <color name="card_bg">#1E1E1E</color>
+    <color name="highlight_bg">#004D40</color>
+    <color name="primary">#80CBC4</color>
+    <color name="primary_dark">#004D40</color>
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#B0B0B0</color>
+    <string name="app_name">نماز</string>
+    <string name="asr">Asr</string>
+    <string name="dhuhr">Dhuhr</string>
+    <string name="error_fetching">Couldn\'t fetch new data. Showing latest available.</string>
+    <string name="exact_alarm_permission_needed">Exact alarm permission needed for notifications on time.</string>
+    <string name="fajr">Fajr</string>
+    <string name="fetching">Fetching prayer times...</string>
+    <string name="grant">Grant</string>
+    <string name="inshallah">Inshallah</string>
+    <string name="isha">Isha</string>
+    <string name="location_permission_needed">Location permission needed to fetch accurate prayer times.</string>
+    <string name="maghrib">Maghrib</string>
+    <string name="next">Next</string>
+    <string name="previous">Previous</string>
+    <string name="rakaat_format">%d Rakaat</string>
+    <style name="BoldToolbarTitle" parent="TextAppearance.MaterialComponents.Headline6">
+        <item name="android:textStyle">bold</item>
+        <item name="android:textSize">24sp</item>
+    </style>
+    <style name="Theme.Namaaz" parent="Theme.MaterialComponents.NoActionBar">
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorPrimaryVariant">@color/primary_dark</item>
+        <item name="colorOnPrimary">#000000</item>
+        <item name="colorSecondary">@color/accent</item>
+        <item name="colorSecondaryVariant">@color/accent</item>
+        <item name="colorOnSecondary">#000000</item>
+        <item name="android:statusBarColor">@color/background</item>
+    </style>
+</resources>
